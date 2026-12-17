@@ -22,22 +22,22 @@
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C094%20hrs%2038%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C155%20hrs%2023%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-6%20hrs%2014%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-47%20hrs%2058%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.59%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-7.11%20million%20lines%20of%20code-blue?style=flat)
 
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   3355 commits        █████░░░░░░░░░░░░░░░░░░░░   20.40 % 
-Tuesday                  3258 commits        █████░░░░░░░░░░░░░░░░░░░░   19.81 % 
-Wednesday                3262 commits        █████░░░░░░░░░░░░░░░░░░░░   19.83 % 
-Thursday                 3696 commits        ██████░░░░░░░░░░░░░░░░░░░   22.47 % 
-Friday                   2793 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.98 % 
-Saturday                 28 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
-Sunday                   56 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
+Monday                   3588 commits        █████░░░░░░░░░░░░░░░░░░░░   20.39 % 
+Tuesday                  3476 commits        █████░░░░░░░░░░░░░░░░░░░░   19.75 % 
+Wednesday                3467 commits        █████░░░░░░░░░░░░░░░░░░░░   19.70 % 
+Thursday                 3956 commits        ██████░░░░░░░░░░░░░░░░░░░   22.48 % 
+Friday                   3025 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.19 % 
+Saturday                 28 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+Sunday                   57 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
 ```
 
 
@@ -47,37 +47,55 @@ Sunday                   56 commits          ░░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-TypeScript               3 hrs 22 mins       ██████████████████░░░░░░░   71.41 % 
-JSON                     39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
-Prisma                   23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.14 % 
-Bash                     5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
-Go                       2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 % 
+TypeScript               5 hrs 28 mins       ███████████░░░░░░░░░░░░░░   42.48 % 
+Other                    2 hrs 17 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.73 % 
+Bash                     1 hr 43 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.44 % 
+Markdown                 1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 % 
+Text                     1 hr 3 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 43 mins       █████████████████████████   100.00 % 
+Claude Code              9 hrs 34 mins       ███████████████████░░░░░░   74.24 % 
+VS Code                  3 hrs 19 mins       ██████░░░░░░░░░░░░░░░░░░░   25.76 % 
 
 💻 Operating System: 
-Mac                      4 hrs 43 mins       █████████████████████████   100.00 % 
+Mac                      12 hrs 53 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 10 hrs 45 mins (83.48%)
+
+✍️ 911 lines written by AI, 114 lines written by hand (88.88% AI-written)
+
+🔤 3,649,913 Input Tokens, 588,876 Output Tokens
+
+💵 $27.98 Estimated AI Cost This Week
+
+🧠 10 AI Sessions, 249 AI Prompts
+
+Sonnet                   1,676 lines         █████████████████████████   100.00 % 
+Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 88.88% of written lines came from AI
+📝 Concise Prompter — average 416 characters per prompt
+🔁 Iterative Prompter — average 25 prompts per session
+🚀 High AI Trust — 7.4% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               34 repos            █████████████░░░░░░░░░░░░   50.75 % 
-Python                   8 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.94 % 
-JavaScript               5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 % 
-Blade                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
-CSS                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
+TypeScript               35 repos            █████████████░░░░░░░░░░░░   51.47 % 
+Python                   8 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
+JavaScript               5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.35 % 
+Blade                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
+CSS                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
 ```
 
 
 
 
- Last Updated on 01/11/2026 07:09:08 UTC
+ Last Updated on 17/12/2026 08:28:09 UTC
 <!--END_SECTION:waka-->
