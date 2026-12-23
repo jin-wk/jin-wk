@@ -22,19 +22,19 @@
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C177%20hrs%207%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C178%20hrs%2035%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-64%20hrs%206%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-65%20hrs%2017%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-7.12%20million%20lines%20of%20code-blue?style=flat)
 
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   3598 commits        █████░░░░░░░░░░░░░░░░░░░░   20.43 % 
-Tuesday                  3476 commits        █████░░░░░░░░░░░░░░░░░░░░   19.73 % 
+Monday                   3598 commits        █████░░░░░░░░░░░░░░░░░░░░   20.42 % 
+Tuesday                  3479 commits        █████░░░░░░░░░░░░░░░░░░░░   19.75 % 
 Wednesday                3467 commits        █████░░░░░░░░░░░░░░░░░░░░   19.68 % 
-Thursday                 3956 commits        ██████░░░░░░░░░░░░░░░░░░░   22.46 % 
+Thursday                 3956 commits        ██████░░░░░░░░░░░░░░░░░░░   22.45 % 
 Friday                   3032 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.21 % 
 Saturday                 28 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 Sunday                   58 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
@@ -47,35 +47,35 @@ Sunday                   58 commits          ░░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-TypeScript               9 hrs 11 mins       ████████████░░░░░░░░░░░░░   48.57 % 
-Bash                     3 hrs 18 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.49 % 
-Other                    1 hr 33 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.25 % 
-Docker                   1 hr 9 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.13 % 
-Markdown                 1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
+TypeScript               9 hrs 9 mins        ████████████░░░░░░░░░░░░░   48.52 % 
+Bash                     3 hrs 19 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.63 % 
+Other                    1 hr 33 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
+Docker                   1 hr 9 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.14 % 
+Markdown                 1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   05.43 % 
 
 🔥 Editors: 
-Claude Code              12 hrs 48 mins      █████████████████░░░░░░░░   67.69 % 
-VS Code                  5 hrs 16 mins       ███████░░░░░░░░░░░░░░░░░░   27.86 % 
-Antigravity              29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
-Antigravity CLI          17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
+Claude Code              12 hrs 46 mins      █████████████████░░░░░░░░   67.65 % 
+VS Code                  5 hrs 5 mins        ███████░░░░░░░░░░░░░░░░░░   26.93 % 
+Antigravity              39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
+Antigravity CLI          18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.60 % 
 Zed                      4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
 
 💻 Operating System: 
-Mac                      18 hrs 56 mins      █████████████████████████   100.00 % 
+Mac                      18 hrs 53 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 57 mins (78.99%)
+⏱ AI Coding Time: 15 hrs 6 mins (79.98%)
 
 ✍️ 169 lines written by AI, 192 lines written by hand (46.81% AI-written)
 
-🔤 3,331,663 Input Tokens, 828,899 Output Tokens
+🔤 3,189,683 Input Tokens, 811,225 Output Tokens
 
-💵 $34.50 Estimated AI Cost This Week
+💵 $33.46 Estimated AI Cost This Week
 
-🧠 13 AI Sessions, 366 AI Prompts
+🧠 14 AI Sessions, 367 AI Prompts
 
 Sonnet                   194 lines           █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -84,8 +84,8 @@ Haiku                    0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 ⚖️ Balanced with AI — 46.81% of written lines came from AI
-📄 Detailed Prompter — average 665 characters per prompt
-🔁 Iterative Prompter — average 28 prompts per session
+📄 Detailed Prompter — average 651 characters per prompt
+🔁 Iterative Prompter — average 26 prompts per session
 🔍 Hands-On Reviewer — 54.03% of changed lines were hand-edited
 ```
 
@@ -102,5 +102,5 @@ CSS                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 22/12/2026 07:20:50 UTC
+ Last Updated on 23/12/2026 06:54:59 UTC
 <!--END_SECTION:waka-->
