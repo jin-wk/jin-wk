@@ -22,22 +22,22 @@
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C196%20hrs%2031%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C201%20hrs%2038%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-83%20hrs%2027%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-89%20hrs%2040%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-7.23%20million%20lines%20of%20code-blue?style=flat)
 
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   3613 commits        █████░░░░░░░░░░░░░░░░░░░░   20.32 % 
-Tuesday                  3503 commits        █████░░░░░░░░░░░░░░░░░░░░   19.70 % 
-Wednesday                3486 commits        █████░░░░░░░░░░░░░░░░░░░░   19.60 % 
-Thursday                 4010 commits        ██████░░░░░░░░░░░░░░░░░░░   22.55 % 
+Monday                   3613 commits        █████░░░░░░░░░░░░░░░░░░░░   20.31 % 
+Tuesday                  3503 commits        █████░░░░░░░░░░░░░░░░░░░░   19.69 % 
+Wednesday                3486 commits        █████░░░░░░░░░░░░░░░░░░░░   19.59 % 
+Thursday                 4010 commits        ██████░░░░░░░░░░░░░░░░░░░   22.54 % 
 Friday                   3081 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.32 % 
-Saturday                 32 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
-Sunday                   59 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
+Saturday                 39 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
+Sunday                   61 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
 ```
 
 
@@ -47,47 +47,47 @@ Sunday                   59 commits          ░░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Rust                     7 hrs 48 mins       ███████░░░░░░░░░░░░░░░░░░   29.97 % 
-TypeScript               5 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   21.31 % 
-Markdown                 4 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.49 % 
-Bash                     3 hrs 19 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.77 % 
-Other                    2 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.07 % 
+Rust                     10 hrs 7 mins       ████████░░░░░░░░░░░░░░░░░   30.99 % 
+Markdown                 6 hrs 29 mins       █████░░░░░░░░░░░░░░░░░░░░   19.86 % 
+TypeScript               5 hrs 32 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.97 % 
+Other                    3 hrs 37 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+Bash                     3 hrs 19 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.17 % 
 
 🔥 Editors: 
-Claude Code              19 hrs 34 mins      ███████████████████░░░░░░   75.15 % 
-VS Code                  4 hrs 43 mins       █████░░░░░░░░░░░░░░░░░░░░   18.17 % 
-Antigravity              1 hr 6 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.28 % 
-Antigravity CLI          33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.13 % 
-Zed                      4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
+Claude Code              25 hrs 37 mins      ████████████████████░░░░░   78.38 % 
+VS Code                  5 hrs 19 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.30 % 
+Antigravity              1 hr 6 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 % 
+Antigravity CLI          33 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.70 % 
+Zed                      4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
 
 💻 Operating System: 
-Mac                      26 hrs 2 mins       █████████████████████████   100.00 % 
+Mac                      32 hrs 42 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 23 hrs 47 mins (91.35%)
+⏱ AI Coding Time: 30 hrs (91.75%)
 
-✍️ 4,764 lines written by AI, 100 lines written by hand (97.94% AI-written)
+✍️ 5,696 lines written by AI, 122 lines written by hand (97.9% AI-written)
 
-🔤 9,543,098 Input Tokens, 2,510,386 Output Tokens
+🔤 12,185,702 Input Tokens, 3,266,269 Output Tokens
 
-💵 $84.38 Estimated AI Cost This Week
+💵 $109.51 Estimated AI Cost This Week
 
-🧠 19 AI Sessions, 567 AI Prompts
+🧠 20 AI Sessions, 663 AI Prompts
 
-Sonnet                   4,767 lines         █████████████████████████   100.00 % 
+Sonnet                   5,699 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Antigravity-Cli          0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.94% of written lines came from AI
-📄 Detailed Prompter — average 764 characters per prompt
-🔁 Iterative Prompter — average 30 prompts per session
-🚀 High AI Trust — 2.32% of changed lines were hand-edited
+🤖 AI-Driven — 97.9% of written lines came from AI
+📄 Detailed Prompter — average 825 characters per prompt
+🔁 Iterative Prompter — average 33 prompts per session
+🚀 High AI Trust — 2.31% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -103,5 +103,5 @@ Blade                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 07:01:01 UTC
+ Last Updated on 27/12/2026 06:52:54 UTC
 <!--END_SECTION:waka-->
