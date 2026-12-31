@@ -8,10 +8,10 @@
 ---
 
 ### 💻 Tech Stack:
-  - Language: TS/JS, PHP, Python
-  - Framework: Nest.js, React, Laravel, FastAPI
+  - Language: Typescript, PHP
+  - Framework: Node.js, Nest.js, React, Laravel
   - Storage: MySQL, Redis
-  - DevOps: AWS, GCP, Docker
+  - DevOps: AWS, Docker, Git, Github Actions
 
 ---
 
