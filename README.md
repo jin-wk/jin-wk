@@ -22,18 +22,18 @@
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C216%20hrs%2043%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C219%20hrs%2031%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-7.26%20million%20lines%20of%20code-blue?style=flat)
 
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   3620 commits        █████░░░░░░░░░░░░░░░░░░░░   20.26 % 
-Tuesday                  3545 commits        █████░░░░░░░░░░░░░░░░░░░░   19.84 % 
-Wednesday                3497 commits        █████░░░░░░░░░░░░░░░░░░░░   19.57 % 
-Thursday                 4026 commits        ██████░░░░░░░░░░░░░░░░░░░   22.53 % 
-Friday                   3081 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.24 % 
+Monday                   3620 commits        █████░░░░░░░░░░░░░░░░░░░░   20.25 % 
+Tuesday                  3545 commits        █████░░░░░░░░░░░░░░░░░░░░   19.83 % 
+Wednesday                3497 commits        █████░░░░░░░░░░░░░░░░░░░░   19.56 % 
+Thursday                 4026 commits        ██████░░░░░░░░░░░░░░░░░░░   22.52 % 
+Friday                   3083 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
 Saturday                 39 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
 Sunday                   64 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
 ```
@@ -45,20 +45,20 @@ Sunday                   64 commits          ░░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Rust                     18 hrs 44 mins      ███████████░░░░░░░░░░░░░░   44.66 % 
-Markdown                 11 hrs 1 min        ███████░░░░░░░░░░░░░░░░░░   26.28 % 
-Other                    4 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.62 % 
-TypeScript               3 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.52 % 
-Text                     2 hrs 39 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.33 % 
+Rust                     20 hrs 21 mins      ████████████░░░░░░░░░░░░░   49.87 % 
+Markdown                 11 hrs 40 mins      ███████░░░░░░░░░░░░░░░░░░   28.60 % 
+Other                    5 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
+Text                     1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
+JSON                     1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   02.48 % 
 
 🔥 Editors: 
-Claude Code              37 hrs 22 mins      ██████████████████████░░░   89.05 % 
-VS Code                  3 hrs 52 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.24 % 
-Antigravity              27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
-Antigravity CLI          15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
+Claude Code              36 hrs 2 mins       ██████████████████████░░░   88.27 % 
+VS Code                  3 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.66 % 
+Antigravity              42 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
+Antigravity CLI          32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
 
 💻 Operating System: 
-Mac                      41 hrs 58 mins      █████████████████████████   100.00 % 
+Mac                      40 hrs 50 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -74,5 +74,5 @@ Blade                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 07:41:27 UTC
+ Last Updated on 01/01/2027 07:55:18 UTC
 <!--END_SECTION:waka-->
