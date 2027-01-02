@@ -29,11 +29,11 @@
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   3620 commits        █████░░░░░░░░░░░░░░░░░░░░   20.25 % 
+Monday                   3620 commits        █████░░░░░░░░░░░░░░░░░░░░   20.24 % 
 Tuesday                  3545 commits        █████░░░░░░░░░░░░░░░░░░░░   19.83 % 
 Wednesday                3497 commits        █████░░░░░░░░░░░░░░░░░░░░   19.56 % 
 Thursday                 4026 commits        ██████░░░░░░░░░░░░░░░░░░░   22.52 % 
-Friday                   3083 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
+Friday                   3090 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.28 % 
 Saturday                 39 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
 Sunday                   64 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
 ```
@@ -45,20 +45,20 @@ Sunday                   64 commits          ░░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Rust                     20 hrs 21 mins      ████████████░░░░░░░░░░░░░   49.87 % 
-Markdown                 11 hrs 40 mins      ███████░░░░░░░░░░░░░░░░░░   28.60 % 
-Other                    5 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-Text                     1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
-JSON                     1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   02.48 % 
+Rust                     12 hrs 33 mins      ███████████░░░░░░░░░░░░░░   44.14 % 
+Markdown                 7 hrs 41 mins       ███████░░░░░░░░░░░░░░░░░░   27.03 % 
+Other                    4 hrs 53 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.21 % 
+JSON                     1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 % 
+Text                     51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
 
 🔥 Editors: 
-Claude Code              36 hrs 2 mins       ██████████████████████░░░   88.27 % 
-VS Code                  3 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.66 % 
-Antigravity              42 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
-Antigravity CLI          32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
+Claude Code              25 hrs 58 mins      ███████████████████████░░   91.26 % 
+VS Code                  1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.79 % 
+Antigravity CLI          17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
+Antigravity              15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
 
 💻 Operating System: 
-Mac                      40 hrs 50 mins      █████████████████████████   100.00 % 
+Mac                      28 hrs 27 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -74,5 +74,5 @@ Blade                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 01/01/2027 07:55:18 UTC
+ Last Updated on 02/01/2027 07:31:10 UTC
 <!--END_SECTION:waka-->
